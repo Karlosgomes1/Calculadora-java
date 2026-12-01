@@ -2,6 +2,6 @@ package calculadora;
 
 public interface Calculavel {
 
-     double calcular (double number1, double number2);
+     double calcular (double numero1, double numero2);
 
 }
